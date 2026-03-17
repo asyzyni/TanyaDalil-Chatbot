@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+
+.font-arabic {
+  font-family: 'Amiri', 'Times New Roman', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E0D8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1CEC5;
+}
+
+/* Subtle background pattern */
+.bg-islamic-pattern {
+  background-color: #FDFBF7;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 3.162l1.621 6.504L27.696 8.35l-3.321 5.86 6.305 2.37-5.86 3.32 2.37 6.306-6.504-1.62L20 30.838l-1.62-6.504-6.076 1.316 3.32-5.86-6.305-2.37 5.86-3.32-2.37-6.306 6.504 1.62L20 3.162z' fill='%2310b981' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
